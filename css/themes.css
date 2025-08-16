@@ -1,0 +1,135 @@
+
+[data-theme="dark"] {
+    --bg-color: #0d1117;
+    --text-color: #c9d1d9;
+    --primary-color: #58a6ff;
+    --secondary-color: #3fb950;
+    --card-bg: #161b22;
+    --terminal-bg: rgba(13, 17, 23, 0.8);
+    --border-color: #30363d;
+    --input-bg: #0d1117;
+    --danger-color: #f85149;
+    --warning-color: #d29922;
+    --success-color: #3fb950;
+    
+    background-color: var(--bg-color);
+    color: var(--text-color);
+}
+
+[data-theme="dark"] .terminal {
+    box-shadow: 0 0 0 1px var(--border-color), 
+                0 0 30px rgba(88, 166, 255, 0.1);
+}
+
+[data-theme="dark"] .demo-card {
+    background-color: var(--card-bg);
+    border: 1px solid var(--border-color);
+}
+
+[data-theme="dark"] .demo-container {
+    background-color: var(--card-bg);
+    border: 1px solid var(--border-color);
+}
+
+[data-theme="dark"] .output-box {
+    background-color: rgba(1, 4, 9, 0.5);
+    border: 1px solid var(--border-color);
+}
+
+[data-theme="dark"] button {
+    background-color: var(--primary-color);
+    color: #fff;
+}
+
+[data-theme="dark"] .cta {
+    background-color: var(--primary-color);
+    color: #fff;
+}
+
+[data-theme="dark"] .cta:hover {
+    background-color: #388bfd;
+}
+
+
+[data-theme="light"] {
+    --bg-color: #f6f8fa;
+    --text-color: #24292e;
+    --primary-color: #0366d6;
+    --secondary-color: #28a745;
+    --card-bg: #ffffff;
+    --terminal-bg: rgba(246, 248, 250, 0.8);
+    --border-color: #d1d5da;
+    --input-bg: #ffffff;
+    --danger-color: #d73a49;
+    --warning-color: #e36209;
+    --success-color: #28a745;
+    
+    background-color: var(--bg-color);
+    color: var(--text-color);
+}
+
+[data-theme="light"] .terminal {
+    box-shadow: 0 0 0 1px var(--border-color), 
+                0 0 30px rgba(3, 102, 214, 0.1);
+}
+
+[data-theme="light"] .demo-card {
+    background-color: var(--card-bg);
+    border: 1px solid var(--border-color);
+}
+
+[data-theme="light"] .demo-container {
+    background-color: var(--card-bg);
+    border: 1px solid var(--border-color);
+}
+
+[data-theme="light"] .output-box {
+    background-color: rgba(255, 255, 255, 0.7);
+    border: 1px solid var(--border-color);
+}
+
+[data-theme="light"] button {
+    background-color: var(--primary-color);
+    color: #fff;
+}
+
+[data-theme="light"] .cta {
+    background-color: var(--primary-color);
+    color: #fff;
+}
+
+[data-theme="light"] .cta:hover {
+    background-color: #0356b6;
+}
+
+
+button:hover {
+    opacity: 0.9;
+    transform: translateY(-1px);
+}
+
+.demo-card:hover {
+    transform: translateY(-5px);
+}
+
+.warning {
+    color: var(--warning-color);
+    font-weight: bold;
+}
+
+.danger {
+    color: var(--danger-color);
+}
+
+.success {
+    color: var(--success-color);
+}
+
+.blink {
+    animation: blink 1s step-end infinite;
+}
+
+@keyframes blink {
+    from, to { opacity: 1; }
+    50% { opacity: 0; }
+}
